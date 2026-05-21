@@ -67,6 +67,7 @@ if __name__ == "__main__":
     print("=== Sistema Text-to-SQL Básico ===")
     print("Ejemplos:")
     print("- agrega persona Victor 22")
+    print("- agrega persona lily 30")
     print("- muestra todas las personas")
     print("- borra persona Victor")
     print("- salir\n")
